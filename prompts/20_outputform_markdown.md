@@ -1,3 +1,19 @@
+프롬프트
+[ 출력 예제 ]
+
+## 주제
+
+한 줄 주제
+
+
+
+## 핵심 내용
+
+- 목록화 1
+
+- 목록화 2
+
+
 
 ## 💡 주제
 [cite_start]**제품 및 서비스 개발과 가격 책정 (Product and Service Development and Pricing)** [cite: 1, 12, 14]
